@@ -1,5 +1,20 @@
-@rhcmn_.
-<!---
-qwerty07gaming/qwerty07gaming is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Aminur Rochman
+
+Mahasiswa Informatika, Telkom University. Sedang belajar keamanan siber dan pelaporan kerentanan secara bertanggung jawab (responsible disclosure).
+
+## Fokus saat ini
+- Belajar dasar web security (OWASP Top 10, HTTP/HTTPS, CORS, autentikasi)
+- Latihan di lab legal seperti TryHackMe, Hack The Box, atau PortSwigger Web Security Academy
+- Membuat proyek kecil dengan Go dan C++
+
+## Pencapaian
+- Sertifikat apresiasi dari Telkom University atas pelaporan kerentanan secara bertanggung jawab: [Cybersecurity-Certificates](https://github.com/rhcmnn/Cybersecurity-Certificates)
+
+## Proyek
+- [SecurePass](https://github.com/rhcmnn/SecurePass): aplikasi pengelola kata sandi pribadi (Go)
+
+## Skill
+Go, C++, SQL, Linux
+
+## Kontak
+[LinkedIn](https://linkedin.com/in/aminur-rochman)
