@@ -8,7 +8,7 @@ Mahasiswa Informatika, Telkom University. Sedang belajar keamanan siber dan pela
 - Membuat proyek kecil dengan Go dan C++
 
 ## Pencapaian
-- Sertifikat apresiasi dari Telkom University atas pelaporan kerentanan secara bertanggung jawab: [Cybersecurity-Certificates](https://github.com/rhcmnn/Cybersecurity-Certificates)
+- Sertifikat apresiasi dari Telkom University atas pelaporan kerentanan secara bertanggung jawab berseverity Critical: [Cybersecurity-Certificates](https://github.com/rhcmnn/Cybersecurity-Certificates)
 
 ## Proyek
 - [SecurePass](https://github.com/rhcmnn/SecurePass): aplikasi pengelola kata sandi pribadi (Go)
