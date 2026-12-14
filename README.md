@@ -18,3 +18,4 @@ Go, C++, SQL, Linux
 
 ## Kontak
 [LinkedIn](https://linkedin.com/in/aminur-rochman)
+[Instagram](https://www.instagram.com/rhcmn._/)
