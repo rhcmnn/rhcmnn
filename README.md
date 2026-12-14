@@ -7,6 +7,9 @@ Mahasiswa Informatika, Telkom University. Sedang belajar keamanan siber dan pela
 - Latihan di lab legal seperti TryHackMe, Hack The Box, atau PortSwigger Web Security Academy
 - Membuat proyek kecil dengan Go dan C++
 
+## Laporan Publik
+- [Login Google di BimaTRI masuk ke akun pelanggan lain](https://github.com/rhcmnn/advisory-bima-plus-login-google): temuan di aplikasi BimaTRI (Indosat/Tri), dilaporkan 20 September 2026. Kronologi dan tanggapan vendor ada di dalam repo.
+
 ## Pencapaian
 - Sertifikat apresiasi dari Telkom University atas pelaporan kerentanan secara bertanggung jawab berseverity Critical: [Cybersecurity-Certificates](https://github.com/rhcmnn/Cybersecurity-Certificates)
 
